@@ -1,0 +1,39 @@
+.mobile-nav{
+    /* width: 80px; */
+    background-color:white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 1;
+    top: 0; 
+    right: 0;
+    padding: 16px;
+    transition: transform 0.5s ease-in;
+}
+.mobile-nav .underline{
+    text-decoration: none; 
+    color: #000;
+   
+}
+.mobile-nav .c{
+ margin: 16px 0;
+}
+mobile-nav .underline:hover{
+    text-decoration: underline;
+
+}
+
+.mobile-nav img{
+    width: 24px;
+    height: 24px;
+    margin: 16px 0;
+}
+.mobile-nav ul{
+    list-style: none;
+}
+.hide-mobile-nav{
+    transform: translateX(300px);
+}
